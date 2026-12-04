@@ -57,6 +57,13 @@
     "additionalPrizePool": 1000000,
     "currency": "CAD"
   },
+  "excludedSourceRecords": [
+    {
+      "date": "2026-01-09",
+      "source": "western_max.ipynb",
+      "reason": "The captured WCLC prize details lack the original requested draw ID."
+    }
+  ],
   "dataset": "draws.json",
   "datasetSha256": "b49dbb3d89b05f229455368458da15447cfecf72f3e6287a33e9cf6ceadc952f"
 }

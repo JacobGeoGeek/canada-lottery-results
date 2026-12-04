@@ -72,8 +72,8 @@ class Draw(TypedDict):
 
 class SourcePrize(NamedTuple):
     winners: int
-    label: str
-    amount: Decimal | None = None
+    displayed_prize: str
+    source_amount: Decimal | None = None
 
 
 def winner_count(value: str | int) -> int:
@@ -105,27 +105,27 @@ def numbers(values: list[str], expected_count: int, maximum: int) -> list[int]:
 
 
 def main_prize(source: SourcePrize, match: str, early_rules: bool) -> tuple[MainPrize, Decimal]:
-    winners, label, amount = source
+    winners, displayed_prize, source_amount = source
     cash = Decimal(0)
     payout: Decimal | str | None
     free_play = match == "3/7" and not early_rules
     if free_play:
-        if label != "FREE PLAY" or amount not in (None, 0):
+        if displayed_prize != "FREE PLAY" or source_amount not in (None, 0):
             raise ValueError("Invalid free play")
         payout = "FREE PLAY"
     else:
-        if label == "NOT WON":
+        if displayed_prize == "NOT WON":
             if winners:
                 raise ValueError(f"Winning category {match} marked NOT WON")
-            payout = amount
+            payout = source_amount
         else:
-            payout = money(label)
+            payout = money(displayed_prize)
         pool = SHARED_MAIN_POOLS.get(match)
         expected = (
             (pool / (winners or 1)).quantize(CENT, rounding=ROUND_HALF_UP)
             if pool is not None else Decimal(FIXED_PRIZES[match])
         )
-        if payout not in (None, expected) or amount not in (None, pool, expected):
+        if payout not in (None, expected) or source_amount not in (None, pool, expected):
             raise ValueError(f"Unexpected cash prize for {match}")
         if payout is not None:
             cash = payout * winners
@@ -139,14 +139,14 @@ def main_prize(source: SourcePrize, match: str, early_rules: bool) -> tuple[Main
 
 
 def additional_prize(draw_numbers: list[int], source: SourcePrize) -> AdditionalPrize:
-    winners, label, amount = source
+    winners, displayed_prize, source_amount = source
     payout = (ADDITIONAL_POOL / winners).quantize(CENT, rounding=ROUND_HALF_UP) if winners else None
-    if label == "NOT WON":
+    if displayed_prize == "NOT WON":
         if winners:
             raise ValueError("Winning additional draw marked NOT WON")
-    elif money(label) != (payout if winners else ADDITIONAL_POOL):
+    elif money(displayed_prize) != (payout if winners else ADDITIONAL_POOL):
         raise ValueError("Unexpected additional draw payout")
-    if amount not in (None, ADDITIONAL_POOL, payout):
+    if source_amount not in (None, ADDITIONAL_POOL, payout):
         raise ValueError("Unexpected additional draw prize amount")
     return {
         "numbers": draw_numbers,
@@ -265,10 +265,19 @@ def legacy_prize(cells: list[Tag]) -> SourcePrize:
     entries = [item.get_text(" ", strip=True) for item in items]
     if not entries:
         entries = [cells[1].get_text(" ", strip=True)]
-    totals = [entry for entry in entries if entry.lower().startswith("total ")]
-    if len(totals) > 1:
-        raise ValueError("Multiple winner totals in prize breakdown")
-    winners = winner_count(totals[0]) if totals else sum(map(winner_count, entries))
+    published_total = None
+    listed_winners = 0
+    for entry in entries:
+        count = winner_count(entry)
+        if re.match(r"total\s", entry, re.IGNORECASE):
+            if published_total is not None:
+                raise ValueError("Multiple winner totals in prize breakdown")
+            published_total = count
+        else:
+            listed_winners += count
+    if published_total is not None and listed_winners > published_total:
+        raise ValueError("Regional winner counts exceed the published total")
+    winners = published_total if published_total is not None else listed_winners
     return SourcePrize(winners, cells[2].get_text(" ", strip=True))
 
 

@@ -59,6 +59,11 @@ class WesternMaxSnapshotTest(unittest.TestCase):
         self.assertEqual(draws[0]["maxMillionsBreakdown"][8]["prizePerWinner"], 1_000_000)
         self.assertNotIn("extra", json.dumps(draws).lower())
         self.assertEqual(manifest["latestVerifiedDraw"], {"id": 1113, "date": "2026-12-01"})
+        self.assertEqual(manifest["excludedSourceRecords"], [{
+            "date": "2026-01-09",
+            "source": "western_max.ipynb",
+            "reason": "The captured WCLC prize details lack the original requested draw ID.",
+        }])
         self.assertEqual(
             [(gap["firstId"], gap["lastId"]) for gap in manifest["gaps"]],
             [(269, 269), (270, 1110), (1112, 1112)],
@@ -103,6 +108,34 @@ class WesternMaxSnapshotTest(unittest.TestCase):
         self.assertEqual(manifest["gaps"], [{
             "firstId": 270, "lastId": 270, "reason": "Legacy WCLC reports no prize information",
         }])
+        self.assertNotIn("excludedSourceRecords", manifest)
+
+    def test_rejects_legacy_draw_when_regional_winners_exceed_total(self):
+        early = (FIXTURES / "draw_269.html").read_text()
+        conflicting = early.replace(
+            '2 - Manitoba</li>',
+            'Total 1</li><li class="prizeBreakdownWinnerListItems">2 - Manitoba</li>',
+        )
+        partial = early.replace("April 20", "April 27").replace(
+            '2 - Manitoba</li>',
+            'Total 2</li><li class="prizeBreakdownWinnerListItems">1 - Manitoba</li>',
+        )
+        empty_history = response(200, json.dumps({
+            "StartPage": 1, "DetailedDrawResults": [], "TotalResults": 0,
+        }))
+        with Session() as session:
+            with patch.object(session, "post", return_value=empty_history), patch.object(
+                session, "get", side_effect=[response(200, conflicting), response(200, partial)],
+            ):
+                draws, manifest = collect_snapshot(session, date(2018, 4, 27), last_draw_id=270)
+
+        self.assertEqual([draw["sourceDrawId"] for draw in draws], [270])
+        self.assertEqual(draws[0]["mainBreakdown"]["summary"], {
+            "totalWinners": 11_786, "totalPrizeFund": 42_900,
+        })
+        self.assertEqual(manifest["missingDrawCount"], 1)
+        self.assertEqual(manifest["gaps"][0]["firstId"], 269)
+        self.assertIn("Regional winner counts exceed the published total", manifest["gaps"][0]["reason"])
 
     def test_collects_a_captured_wclc_legacy_response(self):
         legacy = response(200, (FIXTURES / "january_2026.html").read_text())
@@ -116,7 +149,7 @@ class WesternMaxSnapshotTest(unittest.TestCase):
         with Session() as session:
             with patch.object(session, "post", return_value=empty_history):
                 with patch.object(session, "get", side_effect=fetch):
-                    draws, _ = collect_snapshot(session, date(2026, 1, 9), last_draw_id=1020)
+                    draws, manifest = collect_snapshot(session, date(2026, 1, 9), last_draw_id=1020)
 
         self.assertEqual(len(draws), 1)
         self.assertEqual(draws[0]["date"], "2026-01-09")
@@ -126,6 +159,7 @@ class WesternMaxSnapshotTest(unittest.TestCase):
             "totalWinners": 25_212, "totalPrizeFund": 59_540,
         })
         self.assertEqual(len(draws[0]["maxMillionsBreakdown"]), 14)
+        self.assertNotIn("excludedSourceRecords", manifest)
 
     def test_malformed_draw_is_reported_without_being_published(self):
         payload = json.loads((FIXTURES / "lotto_spot.json").read_text())
@@ -164,6 +198,7 @@ class WesternMaxSnapshotTest(unittest.TestCase):
         self.assertEqual(manifest["schemaVersion"], 1)
         self.assertEqual(manifest["cutoffDate"], "2026-12-03")
         self.assertEqual(manifest["latestVerifiedDraw"], {"id": 1113, "date": "2026-12-01"})
+        self.assertEqual(manifest["excludedSourceRecords"][0]["date"], "2026-01-09")
         draw_ids = [draw["sourceDrawId"] for draw in draws]
         self.assertEqual(draw_ids, list(range(1105, 1114)))
         self.assertEqual(len(draw_ids), manifest["verifiedDrawCount"])

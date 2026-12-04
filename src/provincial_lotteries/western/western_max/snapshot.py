@@ -37,6 +37,7 @@ OFFICIAL_NUMBERS_ARCHIVE = (
     "https://www.wclc.com/display-on/display-on-downloads/western-max-since-inception.htm#page=48"
 )
 LOTTO_SPOT_NUMBERS_ARCHIVE = "https://lottospot.ca/media/0ymdycte/western-max-winning-numbers.pdf"
+WCLC_NOTEBOOK_CAPTURE_DATE = date(2026, 1, 9)
 PAGE_SIZE = 100
 TIMEOUT = 30
 
@@ -212,6 +213,13 @@ def collect_snapshot(
             "currency": "CAD",
         },
     }
+    # Record the known offline capture separately from the HTTP coverage results.
+    if cutoff >= WCLC_NOTEBOOK_CAPTURE_DATE and WCLC_NOTEBOOK_CAPTURE_DATE.isoformat() not in dates:
+        manifest["excludedSourceRecords"] = [{
+            "date": WCLC_NOTEBOOK_CAPTURE_DATE.isoformat(),
+            "source": "western_max.ipynb",
+            "reason": "The captured WCLC prize details lack the original requested draw ID.",
+        }]
     return ordered, manifest
 
 
