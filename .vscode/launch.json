@@ -5,14 +5,13 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Python: Current File",
-            "type": "python",
+            "name": "Python: API",
+            "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/src/main.py", 
+            "module": "src.main",
             "console": "integratedTerminal",
             "justMyCode": true,
-            "cwd": "${workspaceFolder}",
-            "env": {"PYTHONPATH": "${workspaceFolder}"}
+            "cwd": "${workspaceFolder}"
         }
     ]
 }
