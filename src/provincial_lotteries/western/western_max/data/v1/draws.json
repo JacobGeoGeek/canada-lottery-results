@@ -1,0 +1,2486 @@
+[
+  {
+    "sourceDrawId": 1105,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-03",
+    "numbers": [
+      17,
+      25,
+      34,
+      35,
+      43,
+      46,
+      49
+    ],
+    "bonus": 12,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 19303,
+        "totalPrizeFund": 43910.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 2,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 2000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 2,
+          "prizePerWinner": 200.0,
+          "prizeFund": 400.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 65,
+          "prizePerWinner": 100.0,
+          "prizeFund": 6500.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 128,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2560.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1665,
+          "prizePerWinner": 10.0,
+          "prizeFund": 16650.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1580,
+          "prizePerWinner": 10.0,
+          "prizeFund": 15800.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 15861,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          1,
+          9,
+          17,
+          37,
+          39,
+          47,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          5,
+          14,
+          23,
+          24,
+          35,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          8,
+          12,
+          14,
+          25,
+          26,
+          38
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          15,
+          22,
+          25,
+          28,
+          45,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          2,
+          31,
+          38,
+          40,
+          42,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          14,
+          30,
+          36,
+          41,
+          43,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          7,
+          13,
+          15,
+          19,
+          34,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          32,
+          33,
+          37,
+          41,
+          42,
+          44,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          11,
+          14,
+          30,
+          35,
+          47,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          20,
+          30,
+          33,
+          40,
+          46,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          13,
+          15,
+          21,
+          26,
+          32,
+          37
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          19,
+          27,
+          30,
+          38,
+          42,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          28,
+          29,
+          31,
+          33,
+          37,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          13,
+          32,
+          34,
+          37,
+          45,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1106,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-06",
+    "numbers": [
+      7,
+      15,
+      22,
+      32,
+      36,
+      39,
+      41
+    ],
+    "bonus": 13,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 21558,
+        "totalPrizeFund": 49430.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 1,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 1,
+          "prizePerWinner": 200.0,
+          "prizeFund": 200.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 81,
+          "prizePerWinner": 100.0,
+          "prizeFund": 8100.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 156,
+          "prizePerWinner": 20.0,
+          "prizeFund": 3120.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1779,
+          "prizePerWinner": 10.0,
+          "prizeFund": 17790.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1922,
+          "prizePerWinner": 10.0,
+          "prizeFund": 19220.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 17618,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          4,
+          14,
+          19,
+          20,
+          27,
+          37,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          7,
+          21,
+          30,
+          31,
+          33,
+          34
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          2,
+          3,
+          5,
+          11,
+          23,
+          40
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          3,
+          7,
+          13,
+          21,
+          29,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          4,
+          14,
+          21,
+          42,
+          46,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          15,
+          25,
+          35,
+          36,
+          38,
+          40,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          12,
+          22,
+          23,
+          24,
+          40,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          12,
+          14,
+          25,
+          29,
+          39,
+          41,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          8,
+          13,
+          17,
+          33,
+          44,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          8,
+          10,
+          13,
+          26,
+          34,
+          45,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          7,
+          8,
+          15,
+          18,
+          21,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          9,
+          18,
+          20,
+          21,
+          38,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          18,
+          24,
+          26,
+          32,
+          48,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          17,
+          24,
+          30,
+          33,
+          38,
+          40,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1107,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-10",
+    "numbers": [
+      7,
+      18,
+      21,
+      30,
+      40,
+      46,
+      48
+    ],
+    "bonus": 2,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 18972,
+        "totalPrizeFund": 40780.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 4,
+          "prizePerWinner": 200.0,
+          "prizeFund": 800.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 56,
+          "prizePerWinner": 100.0,
+          "prizeFund": 5600.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 132,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2640.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1509,
+          "prizePerWinner": 10.0,
+          "prizeFund": 15090.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1665,
+          "prizePerWinner": 10.0,
+          "prizeFund": 16650.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 15606,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          5,
+          14,
+          24,
+          25,
+          26,
+          33,
+          38
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          11,
+          15,
+          16,
+          24,
+          25,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          9,
+          13,
+          23,
+          36,
+          41,
+          43,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          17,
+          20,
+          24,
+          29,
+          43,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          19,
+          21,
+          26,
+          34,
+          44,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          13,
+          19,
+          25,
+          40,
+          49,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          20,
+          28,
+          36,
+          40,
+          43,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          6,
+          16,
+          26,
+          28,
+          34,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          15,
+          16,
+          18,
+          25,
+          26,
+          36,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          6,
+          10,
+          26,
+          38,
+          41,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          16,
+          18,
+          25,
+          28,
+          33,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          6,
+          20,
+          25,
+          26,
+          30,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          15,
+          16,
+          17,
+          40,
+          44,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          17,
+          24,
+          30,
+          32,
+          33,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1108,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-13",
+    "numbers": [
+      15,
+      31,
+      35,
+      41,
+      43,
+      44,
+      45
+    ],
+    "bonus": 12,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 19209,
+        "totalPrizeFund": 43820.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 2,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 2000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 2,
+          "prizePerWinner": 200.0,
+          "prizeFund": 400.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 66,
+          "prizePerWinner": 100.0,
+          "prizeFund": 6600.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 119,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2380.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1600,
+          "prizePerWinner": 10.0,
+          "prizeFund": 16000.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1644,
+          "prizePerWinner": 10.0,
+          "prizeFund": 16440.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 15776,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          3,
+          6,
+          11,
+          15,
+          21,
+          36,
+          40
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          12,
+          19,
+          21,
+          23,
+          27,
+          29,
+          33
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          22,
+          28,
+          29,
+          35,
+          36,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          10,
+          14,
+          20,
+          30,
+          31,
+          37
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          10,
+          22,
+          25,
+          34,
+          36,
+          45,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          2,
+          7,
+          14,
+          22,
+          31,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          9,
+          19,
+          36,
+          40,
+          42,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          12,
+          21,
+          22,
+          28,
+          35,
+          36
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          7,
+          12,
+          19,
+          24,
+          39,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          15,
+          23,
+          29,
+          31,
+          39,
+          40,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          13,
+          15,
+          16,
+          20,
+          34,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          13,
+          21,
+          22,
+          29,
+          32,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          16,
+          18,
+          19,
+          29,
+          32,
+          37
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          15,
+          19,
+          21,
+          29,
+          32,
+          37,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1109,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-17",
+    "numbers": [
+      2,
+      5,
+      11,
+      18,
+      25,
+      29,
+      50
+    ],
+    "bonus": 4,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 20070,
+        "totalPrizeFund": 49310.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 3,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 3000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 3,
+          "prizePerWinner": 200.0,
+          "prizeFund": 600.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 77,
+          "prizePerWinner": 100.0,
+          "prizeFund": 7700.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 134,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2680.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1756,
+          "prizePerWinner": 10.0,
+          "prizeFund": 17560.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1777,
+          "prizePerWinner": 10.0,
+          "prizeFund": 17770.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 16320,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          6,
+          9,
+          11,
+          12,
+          36,
+          41,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          23,
+          29,
+          39,
+          40,
+          42,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          16,
+          18,
+          30,
+          34,
+          38,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          6,
+          13,
+          14,
+          23,
+          42,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          15,
+          27,
+          32,
+          40,
+          46,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          14,
+          18,
+          22,
+          32,
+          33,
+          43,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          8,
+          9,
+          17,
+          20,
+          28,
+          34,
+          38
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          16,
+          17,
+          23,
+          33,
+          45,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          12,
+          14,
+          22,
+          27,
+          46,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          17,
+          20,
+          30,
+          38,
+          42,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          12,
+          16,
+          32,
+          36,
+          37,
+          38,
+          41
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          21,
+          24,
+          28,
+          33,
+          40,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          15,
+          23,
+          35,
+          44,
+          46,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          3,
+          7,
+          16,
+          19,
+          38,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1110,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-20",
+    "numbers": [
+      9,
+      28,
+      40,
+      41,
+      43,
+      44,
+      48
+    ],
+    "bonus": 29,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 18735,
+        "totalPrizeFund": 41190.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 1,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 3,
+          "prizePerWinner": 200.0,
+          "prizeFund": 600.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 64,
+          "prizePerWinner": 100.0,
+          "prizeFund": 6400.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 115,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2300.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1549,
+          "prizePerWinner": 10.0,
+          "prizeFund": 15490.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1540,
+          "prizePerWinner": 10.0,
+          "prizeFund": 15400.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 15463,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          7,
+          18,
+          26,
+          28,
+          42,
+          43,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          14,
+          16,
+          22,
+          24,
+          28,
+          29
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          9,
+          11,
+          22,
+          34,
+          35,
+          41
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          14,
+          16,
+          31,
+          35,
+          36,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          9,
+          12,
+          26,
+          32,
+          37,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          6,
+          11,
+          14,
+          20,
+          25,
+          26
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          4,
+          7,
+          19,
+          32,
+          35,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          9,
+          19,
+          31,
+          34,
+          40,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          6,
+          7,
+          17,
+          26,
+          38,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          31,
+          36,
+          40,
+          44,
+          47,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          7,
+          30,
+          34,
+          37,
+          41,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          8,
+          21,
+          26,
+          29,
+          32,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          12,
+          20,
+          24,
+          29,
+          30,
+          39,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          10,
+          12,
+          13,
+          23,
+          25,
+          49,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1111,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-24",
+    "numbers": [
+      11,
+      14,
+      23,
+      30,
+      38,
+      41,
+      48
+    ],
+    "bonus": 17,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 17951,
+        "totalPrizeFund": 39840.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 1,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 5,
+          "prizePerWinner": 200.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 49,
+          "prizePerWinner": 100.0,
+          "prizeFund": 4900.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 126,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2520.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1462,
+          "prizePerWinner": 10.0,
+          "prizeFund": 14620.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1580,
+          "prizePerWinner": 10.0,
+          "prizeFund": 15800.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 14728,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          2,
+          30,
+          32,
+          35,
+          36,
+          47,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          6,
+          7,
+          9,
+          14,
+          15,
+          22
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          8,
+          16,
+          25,
+          34,
+          38,
+          42,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          8,
+          18,
+          20,
+          28,
+          32,
+          41
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          9,
+          22,
+          38,
+          41,
+          43,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          14,
+          27,
+          31,
+          33,
+          40,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          18,
+          22,
+          32,
+          34,
+          36,
+          37,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          6,
+          8,
+          28,
+          38,
+          44,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          14,
+          22,
+          25,
+          26,
+          35,
+          43,
+          48
+        ],
+        "totalWinners": 1,
+        "prizePerWinner": 1000000.0,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          9,
+          23,
+          34,
+          35,
+          36,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          15,
+          26,
+          27,
+          36,
+          40,
+          41,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          31,
+          34,
+          38,
+          40,
+          42,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          10,
+          18,
+          35,
+          41,
+          43,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          8,
+          13,
+          15,
+          21,
+          40,
+          42,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1112,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-11-27",
+    "numbers": [
+      5,
+      7,
+      11,
+      14,
+      21,
+      28,
+      34
+    ],
+    "bonus": 36,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 21162,
+        "totalPrizeFund": 48740.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 1,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 4,
+          "prizePerWinner": 200.0,
+          "prizeFund": 800.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 86,
+          "prizePerWinner": 100.0,
+          "prizeFund": 8600.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 137,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2740.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1860,
+          "prizePerWinner": 10.0,
+          "prizeFund": 18600.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1700,
+          "prizePerWinner": 10.0,
+          "prizeFund": 17000.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 17374,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          9,
+          19,
+          34,
+          36,
+          44,
+          45,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          17,
+          22,
+          26,
+          32,
+          36,
+          38,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          5,
+          7,
+          13,
+          20,
+          41,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          7,
+          17,
+          22,
+          24,
+          39,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          3,
+          5,
+          11,
+          32,
+          49,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          5,
+          10,
+          33,
+          42,
+          45,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          3,
+          4,
+          32,
+          33,
+          39,
+          46
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          22,
+          29,
+          33,
+          38,
+          39,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          11,
+          13,
+          21,
+          25,
+          31,
+          48,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          5,
+          10,
+          17,
+          23,
+          40,
+          45
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          8,
+          11,
+          28,
+          35,
+          36,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          6,
+          9,
+          16,
+          33,
+          43,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          11,
+          17,
+          29,
+          31,
+          37,
+          39
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          19,
+          39,
+          40,
+          42,
+          48,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  },
+  {
+    "sourceDrawId": 1113,
+    "sourceUrl": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "date": "2026-12-01",
+    "numbers": [
+      9,
+      13,
+      18,
+      20,
+      22,
+      29,
+      32
+    ],
+    "bonus": 7,
+    "prize": 2000000,
+    "mainBreakdown": {
+      "summary": {
+        "totalWinners": 19145,
+        "totalPrizeFund": 45370.0
+      },
+      "numbersMatched": [
+        {
+          "match": "7 of 7",
+          "totalWinners": 0,
+          "prizePerWinner": 2000000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7 + Bonus",
+          "totalWinners": 0,
+          "prizePerWinner": 100000.0,
+          "prizeFund": 0.0
+        },
+        {
+          "match": "6 of 7",
+          "totalWinners": 1,
+          "prizePerWinner": 1000.0,
+          "prizeFund": 1000.0
+        },
+        {
+          "match": "5 of 7 + Bonus",
+          "totalWinners": 2,
+          "prizePerWinner": 200.0,
+          "prizeFund": 400.0
+        },
+        {
+          "match": "5 of 7",
+          "totalWinners": 85,
+          "prizePerWinner": 100.0,
+          "prizeFund": 8500.0
+        },
+        {
+          "match": "4 of 7 + Bonus",
+          "totalWinners": 112,
+          "prizePerWinner": 20.0,
+          "prizeFund": 2240.0
+        },
+        {
+          "match": "4 of 7",
+          "totalWinners": 1609,
+          "prizePerWinner": 10.0,
+          "prizeFund": 16090.0
+        },
+        {
+          "match": "3 of 7 + Bonus",
+          "totalWinners": 1714,
+          "prizePerWinner": 10.0,
+          "prizeFund": 17140.0
+        },
+        {
+          "match": "3 of 7",
+          "totalWinners": 15622,
+          "prizePerWinner": "FREE PLAY",
+          "prizeFund": null
+        }
+      ]
+    },
+    "maxMillionsBreakdown": [
+      {
+        "numbers": [
+          20,
+          34,
+          36,
+          39,
+          41,
+          43,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          1,
+          13,
+          14,
+          26,
+          33,
+          44,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          6,
+          11,
+          17,
+          21,
+          30,
+          40,
+          43
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          3,
+          14,
+          15,
+          17,
+          21,
+          34,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          12,
+          18,
+          22,
+          24,
+          28,
+          48,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          10,
+          11,
+          12,
+          13,
+          15,
+          20,
+          47
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          7,
+          22,
+          23,
+          34,
+          36,
+          44
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          16,
+          20,
+          30,
+          43,
+          46,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          4,
+          9,
+          11,
+          16,
+          17,
+          32,
+          42
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          12,
+          16,
+          22,
+          31,
+          37,
+          41
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          2,
+          9,
+          34,
+          38,
+          42,
+          43,
+          50
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          5,
+          18,
+          19,
+          31,
+          34,
+          47,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          7,
+          15,
+          22,
+          25,
+          28,
+          38,
+          49
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      },
+      {
+        "numbers": [
+          8,
+          14,
+          22,
+          38,
+          40,
+          46,
+          48
+        ],
+        "totalWinners": 0,
+        "prizePerWinner": null,
+        "totalFunds": 1000000
+      }
+    ]
+  }
+]

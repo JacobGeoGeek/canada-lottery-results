@@ -1,0 +1,76 @@
+{
+  "parent": 37,
+  "state": "issue bodies published; native parent and blocking relationships verified",
+  "tickets": [
+    {
+      "number": 44,
+      "title": "Western Max: prepare validated historical results snapshot",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/44",
+      "blockers": [],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": false,
+      "native_blockers_verified": true
+    },
+    {
+      "number": 43,
+      "title": "Western Max: import historical snapshot through the database migration",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/43",
+      "blockers": [
+        44
+      ],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": true,
+      "native_blockers_verified": true
+    },
+    {
+      "number": 40,
+      "title": "Western Max: expose available draw years",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/40",
+      "blockers": [
+        43
+      ],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": true,
+      "native_blockers_verified": true
+    },
+    {
+      "number": 41,
+      "title": "Western Max: expose draw summaries by year",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/41",
+      "blockers": [
+        43
+      ],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": true,
+      "native_blockers_verified": true
+    },
+    {
+      "number": 42,
+      "title": "Western Max: expose complete prize breakdowns by draw date",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/42",
+      "blockers": [
+        43
+      ],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": true,
+      "native_blockers_verified": true
+    },
+    {
+      "number": 45,
+      "title": "Western Max: collect new draws and catch up through the scheduler",
+      "url": "https://github.com/JacobGeoGeek/canada-lottery-results/issues/45",
+      "blockers": [
+        43
+      ],
+      "parent_reference": 37,
+      "native_parent_verified": true,
+      "native_blockers_created": true,
+      "native_blockers_verified": true
+    }
+  ]
+}

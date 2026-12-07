@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "cutoffDate": "2026-12-03",
+  "firstExpectedDraw": {
+    "id": 269,
+    "date": "2018-04-20"
+  },
+  "lastDrawIdInCoverage": 1113,
+  "latestVerifiedDraw": {
+    "id": 1113,
+    "date": "2026-12-01"
+  },
+  "verifiedDrawCount": 9,
+  "missingDrawCount": 836,
+  "gaps": [
+    {
+      "firstId": 269,
+      "lastId": 269,
+      "reason": "Legacy WCLC returned HTTP 404"
+    },
+    {
+      "firstId": 270,
+      "lastId": 1103,
+      "reason": "Absent from Lotto Spot history; legacy ID not individually probed"
+    },
+    {
+      "firstId": 1104,
+      "lastId": 1104,
+      "reason": "Legacy WCLC returned HTTP 404"
+    }
+  ],
+  "legacyEndpointProbes": [
+    {
+      "id": 269,
+      "url": "https://www.wclc.com/western-max-prize-details.htm?drawNumber=269",
+      "outcome": "Legacy WCLC returned HTTP 404"
+    },
+    {
+      "id": 1104,
+      "url": "https://www.wclc.com/western-max-prize-details.htm?drawNumber=1104",
+      "outcome": "Legacy WCLC returned HTTP 404"
+    }
+  ],
+  "sources": {
+    "lottoSpotHistory": "https://lottospot.ca/api/gamedata/get-draw-results-history",
+    "legacyPrizeDetails": "https://www.wclc.com/western-max-prize-details.htm?drawNumber={draw_id}",
+    "lottoSpotHistoricalNumbersOnly": "https://lottospot.ca/media/0ymdycte/western-max-winning-numbers.pdf",
+    "wclcSinceInceptionNumbersOnly": "https://www.wclc.com/display-on/display-on-downloads/western-max-since-inception.htm#page=48",
+    "jackpotAndRulesFromMay2019": "https://www.playnow.com/mb/resources/documents/lottery/western-max/western-max-game-conditions.pdf#page=2",
+    "originalJackpotAndDrawFormat": "https://filestore.nasplmatrix.org/public/insights/pdf/2013NovemberDecember.pdf#page=81",
+    "originalPrizeTableWclcBooklet": "https://www.scribd.com/document/272348267/LottoFacts-Web"
+  },
+  "validation": {
+    "dateBasis": "Lotto Spot UTC timestamps converted to the Winnipeg calendar date",
+    "uniqueDrawIdsAndDates": true,
+    "mainTotals": "Winner counts and cash funds are calculated from validated main rows.",
+    "additionalPrizePool": 1000000,
+    "currency": "CAD"
+  },
+  "excludedSourceRecords": [
+    {
+      "date": "2026-01-09",
+      "source": "western_max.ipynb",
+      "reason": "The captured WCLC prize details lack the original requested draw ID."
+    }
+  ],
+  "dataset": "draws.json",
+  "datasetSha256": "b49dbb3d89b05f229455368458da15447cfecf72f3e6287a33e9cf6ceadc952f"
+}

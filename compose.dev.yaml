@@ -1,0 +1,22 @@
+name: canada-lottery-results-dev
+
+services:
+  postgres:
+    image: postgres:16.2-bookworm
+    environment:
+      POSTGRES_DB: lottery_dev
+      POSTGRES_USER: lottery_dev
+      # Credentials for this local development database only.
+      POSTGRES_PASSWORD: lottery_dev
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lottery_dev -d lottery_dev"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  postgres_data:
