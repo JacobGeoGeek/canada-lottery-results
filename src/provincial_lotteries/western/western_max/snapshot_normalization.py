@@ -214,6 +214,11 @@ def lotto_spot_prize(row: dict[str, Any]) -> SourcePrize:
     count = winner_count(row["NumberOfWinners"])
     if winner_count(row["NumberOfWinnersLabel"]) != count:
         raise ValueError("Source winner count and label disagree")
+    regional_count = sum(
+        winner_count(region["NumberOfPrizes"]) for region in row.get("RegionBreakdowns", [])
+    )
+    if regional_count > count:
+        raise ValueError("Regional winner counts exceed the published total")
     amount = row.get("PrizeValue")
     return SourcePrize(count, row["PrizeValueLabel"], money(amount) if amount else None)
 
