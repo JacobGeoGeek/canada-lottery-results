@@ -14,7 +14,7 @@ After installing Python, you must
 * For the migrations, if you create a new migration script, you must run the following command: `alembic revision -m "SOME_TEXT_DESCRIPTION"`.
 * To apply the migrations, you must run the following command: `alembic -x url=SOME_DATABASE_CONNECTION_STRING upgrade head`.
 * To downgrade the migrations, you must run the following command: `alembic -x url=SOME_DATABASE_CONNECTION_STRING downgrade -1`.
-* Start the API by typing the following command: `python WORK_FOLDER/src/main.py`.
+* Start the API by typing the following command from the repository root: `python -m src.main`.
 
 
 ## Environnement variables
