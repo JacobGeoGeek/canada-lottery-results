@@ -173,6 +173,32 @@ class WesternMaxSnapshotTest(unittest.TestCase):
         self.assertEqual(manifest["lastDrawIdInCoverage"], 1113)
         self.assertIn("Expected 8 distinct numbers", manifest["gaps"][-1]["reason"])
 
+    def test_rejects_lotto_spot_draws_when_regional_winners_exceed_total(self):
+        for prize_type in ("main", "additional"):
+            with self.subTest(prize_type=prize_type):
+                payload = json.loads((FIXTURES / "lotto_spot.json").read_text())
+                source_draw = payload["DetailedDrawResults"][1]
+                properties = {
+                    item["PropertyName"]: item["PropertyValue"]
+                    for item in source_draw["DrawExtendedProperties"]
+                }
+                if prize_type == "main":
+                    prize = next(row for row in properties["PrizePayouts"]["Results"] if row["Type"] == "6/7")
+                else:
+                    prize = properties["AdditionalResults"]["Groups"][0]["Results"][8]
+                prize["RegionBreakdowns"] = [
+                    {"NumberOfPrizes": prize["NumberOfWinners"]},
+                    {"NumberOfPrizes": 1},
+                ]
+                with Session() as session:
+                    with patch.object(session, "post", return_value=response(200, json.dumps(payload))):
+                        with patch.object(session, "get", return_value=response(404, "")):
+                            draws, manifest = collect_snapshot(session, date(2026, 12, 3))
+
+                self.assertEqual([draw["sourceDrawId"] for draw in draws], [1113])
+                gap = next(gap for gap in manifest["gaps"] if gap["firstId"] == 1111)
+                self.assertIn("Regional winner counts exceed the published total", gap["reason"])
+
     def test_duplicate_response_cannot_produce_duplicate_draws(self):
         payload = json.loads((FIXTURES / "lotto_spot.json").read_text())
         payload["DetailedDrawResults"][1] = payload["DetailedDrawResults"][0]
