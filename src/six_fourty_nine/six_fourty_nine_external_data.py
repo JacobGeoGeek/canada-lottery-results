@@ -22,7 +22,7 @@ _6_49_BASE_URL: Final[str] = "https://ca.lottonumbers.com"
 _6_49_PAGE: Final[str] = "/lotto-649"
 _6_49_CLASSIC_FILE_PATH_URL: Final[str] = "https://www.playnow.com/resources/documents/downloadable-numbers/649.zip"
 _6_49_GP_FILE_PATH_URL: Final[str] = "https://www.playnow.com/resources/documents/downloadable-numbers/649GPs.zip"
-_6_49_RESULT_API: Final[str] = "https://www.playnow.com/services2/lotto/draw/six49"
+_6_49_RESULT_API: Final[str] = "https://www.playnow.com/bclc-lottery-be/services2/lotto/draw/six49"
 
 _DRAW_DATE_FIELD: Final[str] = "DRAW DATE"
 _PRIZE_WON_FIELD: Final[str] = "PRIZE WON"

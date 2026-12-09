@@ -14,6 +14,7 @@ from .models.bonus_draw import BonusDraw
 from .models.result import Result
 
 _DAILY_GRAND_BASE_URL: Final[str] = "https://www.playnow.com"
+_DAILY_GRAND_RESULT_API: Final[str] = f"{_DAILY_GRAND_BASE_URL}/bclc-lottery-be/services2/lotto/draw/dgrd"
 _RESULT_FILE_PATH: Final[str] = "/resources/documents/downloadable-numbers/DailyGrand.zip"
 _FILE_NAME: Final[str] = "DailyGrand.csv"
 _DATE_FORMAT: Final[str] = "%Y-%m-%d"
@@ -56,7 +57,7 @@ def extract_daily_grand_results(year: int) -> list[Result]:
     return csv_file["JSON"].tolist()
 
 def fetch_daily_grand_result(date: datetime.date) -> Response:
-    detail_page: Response = get(f"{_DAILY_GRAND_BASE_URL}/services2/lotto/draw/dgrd/{date.strftime(_DATE_FORMAT)}", headers={"User-Agent": _USER_AGENT.chrome})
+    detail_page: Response = get(f"{_DAILY_GRAND_RESULT_API}/{date.strftime(_DATE_FORMAT)}", headers={"User-Agent": _USER_AGENT.chrome})
 
     if detail_page.status_code != 200:
         raise Exception(f"The date {date} does not exist within the daily grand results \n message: {detail_page.text}")
@@ -84,7 +85,7 @@ def extract_daily_grand_prize_breakdown(response: Response) -> PrizeBreakdown:
 def _build_result_from_zip(row) -> Result:
     """Return the grand price for the selected date"""
     date: Final[str] = row["DRAW DATE"].strftime(_DATE_FORMAT)
-    result_page: Final[Response] = get(f"{_DAILY_GRAND_BASE_URL}/services2/lotto/draw/dgrd/{date}", headers={"User-Agent": _USER_AGENT.chrome})
+    result_page: Final[Response] = get(f"{_DAILY_GRAND_RESULT_API}/{date}", headers={"User-Agent": _USER_AGENT.chrome})
 
     if result_page.status_code != 200:
         raise Exception(f"An error occured while fetching the results for the date {date} \n message: {result_page.text}")
