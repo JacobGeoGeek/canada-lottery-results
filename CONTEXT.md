@@ -35,3 +35,6 @@ _Avoid_: National Extra, Western Max Extra
 
 **Host game**:
 The lottery on whose ticket an Extra selection is purchased. Its draw date determines which Extra draw the selection participates in.
+
+**API marketplace**:
+A platform where customers subscribe to the Canada Lottery Results API. RapidAPI and API.market distribute the same API.

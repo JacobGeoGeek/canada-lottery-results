@@ -18,17 +18,26 @@ After installing Python, you must
 
 
 ## Environnement variables
-* **ENVIRONNEMENT**: PROD or DEV. defeaut is `DEV`.
+* **ENVIRONNEMENT**: Set to `PROD` in the deployed environment to enforce marketplace authentication. Defaults to `DEV` for local development.
 * **ROOT_PATH**: When the API is served via a proxy, the variable will add an extra path prefix that is not seen by your application. For more information: [Behind a Proxy](https://fastapi.tiangolo.com/advanced/behind-a-proxy/?h=proxy). Default value: `""`,
 * **PORT**: Specify the port that the API is running. Default value: `8080`.
 * **HOST**: The IP address that the API is running. Default value: `0.0.0.0`.
-* **RAPIDAPI_PROXY_SECRET**: The variable is used for production only. Its value from the RapidAPI platform checks if the incoming requests come from the RapidAPI only. Default value: `""`.
+* **RAPIDAPI_PROXY_SECRET**: The value RapidAPI sends in `X-RapidAPI-Proxy-Secret` for production requests.
+* **API_MARKET_PROXY_SECRET**: A separate secret for the `X-Api-Market-Proxy-Secret` header in production.
 * **DATABASE_CONNECTION_STRING**: The DB connection string is used to connect to a Postgresql database. format of the string is `postgresql://USER_NAME:PASSWORD@HOST:PORT/DB_NAME`. Default value: `""`.
 * **SENDER_EMAIL**: The email sender. The email will be used to send the lottery results to the recipient. Default value: `""`.
 * **SENDER_PASSWORD**: The email sender's password. Default value: `""`.
 * **RECIPIENT_EMAIL**: The email recipient. this email will receive the lottery results saved in the database. Default value: `""`.
 * **SMTP_SERVER**: The SMTP server. Default value: `smtp.gmail.com`.
 * **SMTP_PORT**: The SMTP port. Default value: `587`.
+
+## API.market setup
+
+Production accepts requests when either marketplace header matches its configured, nonempty secret.
+
+Generate a separate secret with `python -c 'import secrets; print(secrets.token_urlsafe(32))'` and set it as `API_MARKET_PROXY_SECRET` in the production environment. In the API.market Seller Console, import the API's OpenAPI schema. Under **Configure authentication**, select **API Key**, enter `X-Api-Market-Proxy-Secret` as the header name, and enter the same secret as the key value. [API.market's API Source guide](https://docs.api.market/seller-docs/importing-an-api-source#step-5--configure-authentication)
+
+Before publishing, verify that a lottery endpoint works through each marketplace and returns `401` when called directly without a gateway credential.
 
 
 ## Stack
