@@ -39,6 +39,21 @@ Generate a separate secret with `python -c 'import secrets; print(secrets.token_
 
 Before publishing, verify that a lottery endpoint works through each marketplace and returns `401` when called directly without a gateway credential.
 
+## Rotate or revoke a marketplace credential
+
+Store gateway secrets in your deployment's secret store and enter them only in the relevant provider settings. Keep secret values out of source control and OpenAPI files.
+
+### Rotate a credential
+
+1. Schedule the change during a maintenance window. For RapidAPI, coordinate a proxy-secret replacement with the provider and obtain the new value for `X-RapidAPI-Proxy-Secret` from the API's Security settings. For API.market, generate a new secret and replace the **API Key** value in the API Source's backend authentication settings. [RapidAPI proxy header docs](https://docs.rapidapi.com/docs/additional-request-headers) · [API.market authentication setup](https://docs.api.market/seller-docs/importing-an-api-source#step-5--configure-authentication)
+2. Update the matching production secret (`RAPIDAPI_PROXY_SECRET` or `API_MARKET_PROXY_SECRET`) and restart or redeploy every backend instance so it loads the new value. Requests from the marketplace being rotated return `401` wherever the provider and backend values differ.
+3. Call a lottery endpoint through the affected marketplace to verify the new credential works. Check that the other marketplace still succeeds with its existing credential.
+
+### Revoke a credential
+
+1. Set the affected marketplace's production secret to an empty value and restart or redeploy every backend instance.
+2. Verify that requests using the revoked credential receive `401` from the backend and that the other marketplace can still call a lottery endpoint.
+
 
 ## Stack
 This project uses the following libraries:
