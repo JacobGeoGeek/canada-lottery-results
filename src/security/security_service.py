@@ -1,8 +1,24 @@
-from typing import Annotated
-from fastapi import Header, HTTPException
-from config.configuration import configuration, Environnement
+from secrets import compare_digest
 
-def validate_rapidapi_proxy_secret(x_rapidAPI_proxy_secret: Annotated[str | None, Header(..., description="The RapidAPI Proxy Secret")] = None):
-    """Validate the RapidAPI Proxy Secret"""
-    if configuration.environnement == Environnement.PROD  and x_rapidAPI_proxy_secret != configuration.rapidapi_proxy_secret:
-        raise HTTPException(status_code=401, detail="Invalid X-RapidAPI-Proxy-Secret header")
+from fastapi import HTTPException, Request
+
+from config.configuration import Environnement, configuration
+
+
+def validate_marketplace_proxy_secret(request: Request) -> None:
+    """Require a valid marketplace gateway credential in production."""
+    if configuration.environnement != Environnement.PROD:
+        return
+
+    credentials = (
+        ("X-RapidAPI-Proxy-Secret", configuration.rapidapi_proxy_secret),
+        ("X-Api-Market-Proxy-Secret", configuration.api_market_proxy_secret),
+    )
+    for header_name, expected_secret in credentials:
+        provided_secret = request.headers.get(header_name)
+        if expected_secret and provided_secret and compare_digest(
+            provided_secret.encode(), expected_secret.encode()
+        ):
+            return
+
+    raise HTTPException(status_code=401, detail="Invalid marketplace gateway credentials")

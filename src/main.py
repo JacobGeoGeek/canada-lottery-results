@@ -8,7 +8,7 @@ from lottomax import lottomax_route
 from six_fourty_nine import six_fourty_nine_route
 from daily_grand import daily_grand_route
 from config.configuration import configuration, Environnement
-from security.security_service import validate_rapidapi_proxy_secret
+from security.security_service import validate_marketplace_proxy_secret
 from scheduler.scheduler import Scheduler
 
 scheduler: Final[Scheduler] = Scheduler()
@@ -24,7 +24,7 @@ app = FastAPI(
     description="API for Canada lottery results",
     version="1.0.0",
     root_path=configuration.root_path,
-    dependencies=[Depends(validate_rapidapi_proxy_secret)],
+    dependencies=[Depends(validate_marketplace_proxy_secret)],
     lifespan=life_span
 )
 
