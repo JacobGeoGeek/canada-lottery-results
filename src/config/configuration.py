@@ -10,6 +10,7 @@ class Configuration(BaseSettings):
     port: int = 8080
     host: str = "0.0.0.0"
     rapidapi_proxy_secret: str = ""
+    api_market_proxy_secret: str = ""
     database_connection_string: str = ""
     sender_email: str = ""
     sender_password: str = ""
